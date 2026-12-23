@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Growth Agency helps local businesses create customer replies, social captions and manage leads in Hindi, English and Gujarati.">
+<meta name="theme-color" content="#123b8a">
+<title>AI Growth Agency | Grow your local business</title>
+<style>
+:root{--navy:#102d68;--blue:#2563eb;--sky:#eaf1ff;--ink:#14213d;--muted:#64748b;--line:#dbe4f0;--white:#fff;--green:#0f9d70}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f7f9fd;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);font-size:18px}
+.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#102d68);display:grid;place-items:center;color:white;font-weight:900}
+.navlinks{display:flex;gap:24px;color:#475569;font-size:14px}.navlinks a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 18px;background:var(--blue);color:white;font-weight:700;cursor:pointer;min-height:44px}.btn:hover{filter:brightness(.94)}.btn.secondary{background:#eaf1ff;color:#1744a0}.btn.dark{background:var(--navy)}
+.hero{padding:76px 0 58px;background:radial-gradient(circle at 80% 10%,#dce8ff 0,transparent 34%),linear-gradient(135deg,#f8fbff,#eef4ff)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center}
+.eyebrow{display:inline-flex;padding:7px 12px;border-radius:99px;background:#e1ebff;color:#1744a0;font-size:13px;font-weight:800}
+h1{font-size:clamp(38px,5vw,60px);line-height:1.06;letter-spacing:-2px;margin:18px 0;color:#102d68}
+.lead{font-size:18px;color:#53627a;max-width:620px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.note{font-size:12px;color:#718096;margin-top:14px}
+.preview{background:#fff;border:1px solid #dce5f2;border-radius:22px;padding:22px;box-shadow:0 20px 55px #193b7517}
+.preview-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-weight:800}
+.live{font-size:11px;color:#087c59;background:#e2f7ef;padding:5px 9px;border-radius:99px}
+.chat{display:flex;flex-direction:column;gap:12px}.bubble{padding:12px 14px;border-radius:15px;max-width:88%;font-size:14px}.in{background:#f0f4fa;align-self:flex-start}.out{background:#e7efff;align-self:flex-end}
+.lang{font-size:11px;color:#64748b;font-weight:700;margin-bottom:3px}
+section{padding:64px 0}.section-title{text-align:center;max-width:680px;margin:0 auto 34px}.section-title h2{font-size:32px;letter-spacing:-.8px;color:var(--navy);margin:0 0 8px}.section-title p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.ico{width:44px;height:44px;display:grid;place-items:center;background:var(--sky);border-radius:13px;font-size:21px}.card h3{margin:15px 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+.demo{background:#edf3ff}.demo-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+label{display:block;font-size:13px;font-weight:700;margin:13px 0 6px}input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:12px;font:inherit;background:#fff;color:var(--ink);min-height:44px}textarea{min-height:104px;resize:vertical}
+.output{background:#f7f9fd;border:1px dashed #b9c9e3;border-radius:12px;padding:15px;min-height:150px;white-space:pre-wrap;color:#334155;font-size:14px}
+.small{font-size:12px;color:var(--muted)}.tag{display:inline-block;background:#e9f1ff;color:#1c4aa5;border-radius:7px;padding:4px 8px;font-size:11px;font-weight:800}
+.pricing{max-width:720px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}.price{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.price.featured{border:2px solid var(--blue)}.price h3{margin:0;color:var(--navy)}.amount{font-size:30px;font-weight:900;margin:12px 0}.price ul{padding-left:19px;color:var(--muted);font-size:14px}
+footer{background:#0f2859;color:#dbe7ff;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{margin:5px 0;color:#b9c9e6;font-size:13px}
+.toast{margin-top:12px;color:#087c59;font-size:13px;min-height:20px}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:52px 0 42px}.hero-grid,.demo-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.pricing{grid-template-columns:1fr}section{padding:48px 0}.hero-grid{gap:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">AI</span> AI Growth Agency</a>
+<nav class="navlinks"><a href="#services">Services</a><a href="#demo">Try AI</a><a href="#pricing">Plans</a></nav>
+<a class="btn" href="#demo">Try the demo</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">SMARTER CUSTOMER COMMUNICATION</span>
+<h1>Turn more conversations into customers.</h1>
+<p class="lead">A simple AI-powered assistant concept for local businesses. Create customer replies, social captions and follow-up messages in Hindi, English or Gujarati.</p>
+<div class="actions"><a class="btn" href="#demo">Try the free demo</a><a class="btn secondary" href="#services">Explore features</a></div>
+<p class="note">A starter website and interactive demo. Live AI and messaging integrations are not connected yet.</p></div>
+<div class="preview"><div class="preview-head"><span>Customer conversation</span><span class="live">● DEMO</span></div>
+<div class="chat"><div class="bubble in"><div class="lang">CUSTOMER · HINDI</div>Namaste, aaj haircut ke liye appointment mil sakti hai?</div>
+<div class="bubble out"><div class="lang">AI REPLY · HINDI</div>Namaste! Zaroor. Aap kis time aana pasand karenge? Main aapki appointment request note kar sakta hoon.</div>
+<div class="bubble in"><div class="lang">CUSTOMER · GUJARATI</div>તમારા અહીં આજે ઓફર છે?</div>
+<div class="bubble out"><div class="lang">AI REPLY · GUJARATI</div>નમસ્તે! અમારી ઓફર વિશે જાણવા માટે કૃપા કરીને કઈ સર્વિસ જોઈએ છે તે જણાવશો?</div></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-title"><h2>Tools to help your business grow</h2><p>One simple workspace for everyday marketing and customer communication.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">💬</div><h3>Customer reply assistant</h3><p>Draft polite, helpful responses to common customer questions in three languages.</p></div>
+<div class="card"><div class="ico">📣</div><h3>Social media content</h3><p>Generate promotional captions, post ideas and calls to action for your business.</p></div>
+<div class="card"><div class="ico">📋</div><h3>Lead follow-up</h3><p>Keep track of enquiries and follow-ups in a simple local lead list.</p></div>
+</div></div></section>
+<section class="demo" id="demo"><div class="wrap"><div class="section-title"><h2>Try the AI reply demo</h2><p>Enter a business type and customer message. This demo uses built-in sample response logic, not a live AI model.</p></div>
+<div class="demo-grid"><div class="panel"><span class="tag">REPLY GENERATOR</span>
+<label for="business">Business type</label><select id="business"><option>Restaurant</option><option>Clothing shop</option><option>Salon</option><option>Gym</option><option>Other local business</option></select>
+<label for="language">Reply language</label><select id="language"><option value="hi">Hindi</option><option value="en">English</option><option value="gu">Gujarati</option></select>
+<label for="customer">Customer message</label><textarea id="customer" placeholder="Example: What are your timings today?"></textarea>
+<button class="btn" id="generate" type="button">Generate reply</button><div class="toast" id="toast" aria-live="polite"></div></div>
+<div class="panel"><div class="preview-head"><span>Suggested response</span><span class="tag">EDIT BEFORE SENDING</span></div><div class="output" id="output">Your suggested customer reply will appear here.</div><p class="small">Please verify prices, availability and business details before sending. No message is sent automatically.</p><button class="btn secondary" id="copy" type="button">Copy response</button></div></div>
+</div></section>
+<section id="pricing"><div class="wrap"><div class="section-title"><h2>Start simple</h2><p>These are suggested packages for your future service. No payments are collected on this website.</p></div>
+<div class="pricing"><div class="price"><h3>Free trial</h3><div class="amount">₹0</div><ul><li>Try reply and caption drafts</li><li>Explore the workflow</li><li>Manual customer follow-up</li></ul><a class="btn secondary" href="#demo">Try demo</a></div>
+<div class="price featured"><span class="tag">FUTURE PLAN</span><h3>Growth</h3><div class="amount">Contact for pricing</div><ul><li>Business-specific content support</li><li>Lead tracking workflow</li><li>Messaging integrations, once configured</li></ul><a class="btn" href="#contact">Ask about setup</a></div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="section-title"><h2>Ready to grow?</h2><p>Tell us what kind of business you run and what you want help with.</p><p class="small">Contact form is a demo placeholder. Add your real business email or WhatsApp link before publishing.</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>AI Growth Agency</strong><p>Practical AI tools for local business growth.</p></div><p>© <span id="year"></span> AI Growth Agency. Starter website.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+$("year").textContent=new Date().getFullYear();
+$("generate").addEventListener("click",()=>{
+ const msg=$("customer").value.trim(), lang=$("language").value, biz=$("business").value;
+ if(!msg){$("toast").textContent="Please enter the customer's message first.";return;}
+ let reply="";
+ if(lang==="hi") reply=`नमस्ते! ${biz} से संपर्क करने के लिए धन्यवाद। आपकी पूछताछ मिल गई है। कृपया अपनी ज़रूरत और पसंदीदा समय बताएं, ताकि हम सही जानकारी दे सकें।`;
+ else if(lang==="gu") reply=`નમસ્તે! ${biz} નો સંપર્ક કરવા બદલ આભાર. અમને તમારો સંદેશ મળ્યો છે. કૃપા કરીને તમારી જરૂરિયાત અને અનુકૂળ સમય જણાવશો, જેથી અમે યોગ્ય માહિતી આપી શકીએ.`;
+ else reply=`Hello! Thanks for contacting our ${biz}. We have received your enquiry. Please share a little more about what you need and your preferred time, so we can help with the right information.`;
+ $("output").textContent=reply+"\n\n[Demo response based on a template. Please personalize before sending.]";
+ $("toast").textContent="Draft created. Review it before sending.";
+});
+$("copy").addEventListener("click",async()=>{
+ const t=$("output").textContent;
+ try{await navigator.clipboard.writeText(t);$("toast").textContent="Response copied.";}
+ catch(e){$("toast").textContent="Select and copy the response manually.";}
+});
+</script>
+</body></html>
